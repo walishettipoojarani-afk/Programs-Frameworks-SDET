@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="os" value="Windows"/>
+  <parameter name="browser" value="chrome"/>
+  
+    <classes>
+   <!--  <class name="testCases.TC01_RegisterTestCase"/> -->
+    <!--  <class name="testCases.TC02_LoginTestCases"/> -->
+      <class name="testCases.TC03_LoginWithDDT"/>
+    </classes>
+  </test> 
+</suite> <!-- Suite -->

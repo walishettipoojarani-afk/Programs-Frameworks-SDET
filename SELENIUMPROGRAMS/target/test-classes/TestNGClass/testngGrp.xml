@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="GroupSuite">
+  <test thread-count="5" name="GroupTest">
+    <groups>
+    	<run>
+    	<!--	<include name="sanity"/> -->
+    		<include name="functional"/>
+    	<!--	<exclude name="regression"/> -->
+    	</run>
+    </groups>
+    
+    <classes>
+      <class name="TestNGClass.GroupClass3"/>
+      <class name="TestNGClass.GroupClass2"/>
+      <class name="TestNGClass.GroupClass1"/>
+    </classes>
+  </test> <!-- GroupTest -->
+</suite> <!-- GroupSuite -->
