@@ -1,0 +1,10 @@
+package WebTables;
+
+public class TableStream {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

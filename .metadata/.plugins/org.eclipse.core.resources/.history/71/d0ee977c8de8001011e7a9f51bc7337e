@@ -1,0 +1,47 @@
+package testCases;
+
+import java.time.Duration;
+
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
+
+import pageObjects.RegisterPage;
+import pageObjects.UserRegistrationPage;
+
+
+public class RegisterTestCase
+{
+	WebDriver driver;
+	@BeforeTest
+	public void setUpBrowser()
+	{
+		driver = new ChromeDriver();
+		driver.get("https://rahulshettyacademy.com/client/#/auth/login");
+		driver.manage().window().maximize();
+		JavascriptExecutor js = (JavascriptExecutor)driver;
+		js.executeScript("document.body.style.zoom='75%'");
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+	}
+	
+	@Test
+	public void registeration()
+	{
+		RegisterPage register = new RegisterPage(driver);
+		register.clickRegister();
+		UserRegistrationPage registration = new UserRegistrationPage(driver);
+		registration.setFirstName("qwert");
+		registration.setLastName("poiuyt");
+		registration.setEmail("qwert@gmail.com");
+		registration.setPhoneNum("0987654321");
+		registration.selectOptions("Student");
+		registration.selectRadioButton("Female");
+		registration.setPassword("poiuytr@123");
+		registration.termsCheckbox();
+		registration.submitButton();
+	}
+	
+	
+}

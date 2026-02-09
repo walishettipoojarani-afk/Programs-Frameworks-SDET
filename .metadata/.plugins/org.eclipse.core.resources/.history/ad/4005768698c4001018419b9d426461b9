@@ -1,0 +1,19 @@
+package LocatorsPractice;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+public class LocatorsIntro 
+{
+
+	public static void main(String[] args) 
+	{
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://rahulshettyacademy.com/locatorspractice/");
+		driver.findElement(By.cssSelector("input[type='text']")).sendKeys("abacus@gmail.com");
+		driver.findElement(By.cssSelector("input[type='password']")).sendKeys("Abacus@123");
+
+	}
+
+}

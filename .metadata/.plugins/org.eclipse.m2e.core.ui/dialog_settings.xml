@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\po370287\NEW-workspace"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="FRAMEWORKPRACTICE.FRAMEWORKPRACTICE"/>
+			<item value="SDETFRAMEWORK.frameworkSDET"/>
+			<item value="SDETFRAMEWORK.SdetFramework"/>
+			<item value="SDETFRAMEWORK.FrameworkSDET"/>
+			<item value="FrameworkRahulShetty.Framework"/>
+			<item value="Selenium.AmazonIphonePriceSort"/>
+			<item value="Selenium.AmazonIPhone"/>
+			<item value="Selenium.AmazonEcart"/>
+			<item value="Selenium.PageObjectMedelPractice"/>
+			<item value="Selenium.SELENIUMPROGRAMS"/>
+		</list>
+		<list key="groupId">
+			<item value="FRAMEWORKPRACTICE"/>
+			<item value="SDETFRAMEWORK"/>
+			<item value="FrameworkRahulShetty"/>
+			<item value="Selenium"/>
+		</list>
+		<list key="artifactId">
+			<item value="FRAMEWORKPRACTICE"/>
+			<item value="frameworkSDET"/>
+			<item value="SdetFramework"/>
+			<item value="FrameworkSDET"/>
+			<item value="Framework"/>
+			<item value="AmazonIphonePriceSort"/>
+			<item value="AmazonIPhone"/>
+			<item value="AmazonEcart"/>
+			<item value="PageObjectMedelPractice"/>
+			<item value="SELENIUMPROGRAMS"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>
